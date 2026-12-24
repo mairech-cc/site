@@ -26,7 +26,7 @@ const styles = {
     overflow: "auto",
 
     "&>h2": {
-      fontFamily: "Roboto",
+      fontFamily: "Roboto Variable",
     }
   }),
 };

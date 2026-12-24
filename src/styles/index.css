@@ -1,7 +1,16 @@
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import "@fontsource-variable/jetbrains-mono/wght.css";
+@import "@fontsource-variable/jetbrains-mono/wght-italic.css";
+@import "@fontsource-variable/newsreader/opsz.css";
+@import "@fontsource-variable/newsreader/opsz-italic.css";
+@import "@fontsource-variable/roboto/wght.css";
+@import "@fontsource-variable/roboto/wght-italic.css";
+@import "@fontsource/space-mono/400.css";
+@import "@fontsource/space-mono/400-italic.css";
+@import "@fontsource/space-mono/700.css";
+@import "@fontsource/space-mono/700-italic.css";
 
 :root {
-  font-family: "Roboto", Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-family: "Roboto Variable", Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
   font-weight: 400;
   line-height: 1.5;
   color-scheme: light dark;
@@ -40,7 +49,7 @@ h1 {
 }
 
 h2 {
-  font-family: "Newsreader", serif;
+  font-family: "Newsreader Variable", serif;
   font-size: 2em;
   margin-bottom: 0;
 }

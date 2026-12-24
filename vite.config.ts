@@ -1,7 +1,6 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import svgr from "vite-plugin-svgr";
-import webfontDownload from "vite-plugin-webfont-dl";
 import EntryShakingPlugin from "vite-plugin-entry-shaking";
 import { plugin as mdPlugin, Mode } from "vite-plugin-markdown";
 
@@ -9,7 +8,6 @@ export default defineConfig({
   plugins: [
     react(),
     svgr(),
-    webfontDownload(),
     EntryShakingPlugin({
       targets: [
         "@tabler/icons-react",

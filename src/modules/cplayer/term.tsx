@@ -42,12 +42,12 @@ export function CPlayTerminal({
 
     async function loadTerm(a: FontFace[]) {
       if (a.length == 0) {
-        document.fonts.load('12px "JetBrains Mono"').then(loadTerm);
+        document.fonts.load('12px "JetBrains Mono Variable"').then(loadTerm);
         return;
       }
 
       term = new Terminal({
-        fontFamily: '"JetBrains Mono"',
+        fontFamily: '"JetBrains Mono Variable"',
         fontSize: 12,
         cursorBlink: true,
         convertEol: true,
@@ -168,7 +168,7 @@ export function CPlayTerminal({
     <div
       ref={setDiv}
       css={{
-        fontFamily: '"JetBrains Mono"',
+        fontFamily: '"JetBrains Mono Variable"',
         fontSize: "12px",
         width: "100%",
         height: "100%"

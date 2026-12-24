@@ -327,7 +327,7 @@ export function CPlayerImpl({ baseFiles }: {
         ref={div}
         css={{
           gridArea: "1 / 2 / 3 / 2",
-          fontFamily: '"JetBrains Mono"',
+          fontFamily: '"JetBrains Mono Variable"',
           transition: "all .5s",
           width: "0px",
           background: "black",
